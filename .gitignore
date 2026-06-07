@@ -1,5 +1,5 @@
-.idea
 *.jfr
-.mvn
+/.mvn/
 *.class
 *.jar
+/.idea/
